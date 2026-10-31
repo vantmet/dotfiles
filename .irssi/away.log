@@ -1,0 +1,30 @@
+--- Log opened Tue May 05 17:20:38 2009
+17:28 #gentoo: ?/<g2/ g>/niarbehtg?/>g ehad a test in Chemistry recently, hadn't studied for it, arrived to class late.  I got test 42.  I didn't panic.  I did well.
+17:32 #gentoo: ?/<g2/ g>/infojunkyg?/>g eXquestion: i have to ask: why 'pull it across' to a workstation? clarify your intent here ?
+21:21 ?/<g?/nevynxxxg?/>g eVERIFY REGISTER nevynxxx wmgrzxarsmcx
+--- Log closed Tue May 05 21:25:30 2009
+--- Log opened Tue May 05 21:53:44 2009
+21:54 #gentoo: ?/<g2/ g>/Aleisterg?/>g eniarbeht: s2ram between classes and shuts it down when i am heading home.
+23:50 #gentoo: ?/<g2/ g>/titu_g?/>g ethank you for clarification
+--- Day changed Wed May 06 2009
+00:12 #gentoo: ?/<g2/ g>/titug?/>g ekoollman: have not ttried that. ran xorgconfig because before that when I did startx, my mouse and keyboard were not detected
+00:13 #gentoo: ?/<g2/ g>/_genuser_g?/>g ekoollman: lol. that's the main problem that I forgot to mention. That smaller is not in the box yet and has data on it. That I was going to copy from after setting up the first one. Then I'd rebuilt the raid and blow away the old one (smaller) and let it sync.
+00:14 #gentoo: ?/<g2/ g>/_genuser_g?/>g ekoollman: probably time to put them both in, copy over data to an ext3 partition on the bigger one then build on the smaller one. copy the data back and add the bigger disk....
+00:15 #gentoo: ?/<g2/ g>/_genuser_g?/>g ekoollman: oh don't worry I've done that before. mkefs2 -j /dev/hda2 instead of sda2. LOL
+00:16 #gentoo: ?/<g2/ g>/_genuser_g?/>g ekoollman: thanks for the reminder and your help. :) yeah that's why I'm creating the raid so at the disk failure will be captures. Then the backup will only be important data. I won't backup the gigs of videos....
+00:17 #gentoo: ?/<g2/ g>/_genuser_g?/>g ekoollman: *at least the disk failures will captured. (that was one messed up sentence).
+02:28 #gentoo: ?/<g2/ g>/MidasManchug?/>g emy kernel build claims support of it, however tries to load the firmware for it which doesn't exist on my system?
+06:49 #gentoo: ?/<g2/ g>/yegorg?/>g eMaris: out of clay, or zygotes?
+09:40 #gentoo: ?/<g2/ g>/fragalotg?/>g eiskren: that helps, yes :P
+10:06 #gentoo: ?/<g2/ g>/AllenJBg?/>g eDrEeevil: Such helpful information -.-
+10:26 #gentoo: ?/<g2/ g>/Eaglerayg?/>g edaemonflower: recommend you also read the gdb manpage, it'll help
+10:27 #gentoo: ?/<g2/ g>/Doc235g?/>g elooking for help this morning
+10:28 #gentoo: ?/<g2/ g>/Doc235g?/>g eanyone, ok. got xorg working, able to get kde running, got my ati-drivers trying to run and when i restarted x/kde my keyboar/mouse/video froze (dual monitor_ still doing it's thing on emerge wprld. now it is under the edev? i think and need help on how to get back control
+10:31 #gentoo: ?/<g2/ g>/Eaglerayg?/>g ejanus_: :-) best of luck with sorting out whatever issue you're having. And give us a yell in here if you need help setting it up once you have svn working
+10:32 #gentoo: ?/<g2/ g>/Doc235g?/>g eanyone, ok. got xorg working, able to get kde running, got my ati-drivers trying to run and when i restarted x/kde my keyboar/mouse/video froze (dual monitor_ still doing it's thing on emerge wprld. now it is under the edev? i think and need help on how to get back control
+10:34 #gentoo: ?/<g2/ g>/Doc235g?/>g eEagleray, ok. got xorg working, able to get kde running, got my ati-drivers trying to run and when i restarted x/kde my keyboar/mouse/video froze (dual monitor_ still doing it's thing on emerge wprld. now it is under the edev? i think and need help on how to get back control
+10:35 #gentoo: ?/<g2/ g>/Eaglerayg?/>g eDoc235: yeah I did get your post, but it's not my forte - better to send to the whole channel, somebody else will help
+10:35 #gentoo: ?/<g2/ g>/Doc235g?/>g eok. got xorg working, able to get kde running, got my ati-drivers trying to run and when i restarted x/kde my keyboar/mouse/video froze (dual monitor_ still doing it's thing on emerge wprld. now it is under the edev? i think and need help on how to get back control
+--- Log closed Wed May 06 10:42:05 2009
+--- Log opened Wed May 06 15:45:46 2009
+--- Log opened Tue Aug 16 12:34:40 2011

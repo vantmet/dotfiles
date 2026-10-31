@@ -1,0 +1,7 @@
+/set: Scheme missing.
+--2011-08-15 13:58:49--  http://awl_display_key/
+Resolving awl_display_key... failed: Name or service not known.
+wget: unable to resolve host address `awl_display_key'
+--2011-08-15 13:58:49--  http://%25k/
+Resolving %k... failed: Name or service not known.
+wget: unable to resolve host address `%k'
