@@ -171,3 +171,7 @@ alias tmux='tmux -u'
 # zoxide
 eval "$(zoxide init zsh)"
 alias cd='z'
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/nevyn/.local/bin:$PATH"
